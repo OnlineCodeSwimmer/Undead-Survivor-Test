@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Zombie White
+  m_Controller: {fileID: 9100000, guid: c350523a34d0f4a40a66293b5cd61a12, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: b84dc928e41abe14db02ea5f61e2951f, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: aeeed2ade2420964192f7e5b251e5593, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: d3cb04d631dcada4981034f467b41f5e, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: d3cb04d631dcada4981034f467b41f5e, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 10b0f52b4aff95e4b9a60590fd788c70, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 10b0f52b4aff95e4b9a60590fd788c70, type: 2}
